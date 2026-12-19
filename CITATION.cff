@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Se usar esta obra, cite-a conforme os metadados abaixo."
+title: "Código Penal anotado"
+authors:
+  - family-names: "Souza Lima Júnior"
+    given-names: "Domingos José de"
+license: CC-BY-4.0
+url: "https://github.com/dom-lima/cp-anotado"
+abstract: "Código Penal (Decreto-Lei nº 2.848/1940), Parte Geral (arts. 1º a 120, incluindo o art. 91-A), anotado com jurisprudência do STF e do STJ e atos do CNJ, artigo por artigo. Edição em vade-mécum."
